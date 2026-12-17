@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Datenschutz · PhotoManagement</title>
+<style>
+:root{font:112.5%/1.62 system-ui,sans-serif;color:#142d37;background:#f6faf8;--accent:#086655;--line:#b7d6cf}
+body{max-width:39rem;padding:1.75rem clamp(1.2rem,4vw,2.4rem);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.86rem}
+header{border-bottom:1px solid var(--line);padding-bottom:1.2rem}
+footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;margin-top:3rem}
+a{color:var(--accent);text-underline-offset:.2em}
+header a:first-child{font-weight:730;text-decoration:none;letter-spacing:-.02em}
+h1{font-size:clamp(1.92rem,5vw,2.75rem);letter-spacing:-.04em;line-height:1.12;margin:2.5rem 0 1.2rem;text-wrap:balance;overflow-wrap:anywhere}
+h2{margin:1.75rem 0 .45rem;font-size:1.2rem;line-height:1.3}
+p{margin:.4rem 0 .9rem}
+.intro{font-size:1.12rem}
+code{font-size:.92em}
+@media(prefers-color-scheme:dark){:root{color:#e0edea;background:#10242a;--accent:#8ee7ce;--line:#34535a}}
+</style>
+</head>
+<body>
+<header><a href="./" lang="en">PhotoManagement</a><a href="datenschutz.html">Datenschutz</a></header>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="intro">Diese Hinweise beschreiben die Google-Drive-Sicherung der privaten Anwendung PhotoManagement von FlorianPfaff.</p>
+<h2>Welche Daten die Anwendung verwendet</h2>
+<p>Die Anwendung prüft die E-Mail-Adresse des angemeldeten Google-Kontos, damit sie Sicherungen dem richtigen Konto zuordnet. Sie verwendet die Google-Drive-Berechtigung <code>drive.file</code> für selbst angelegte oder ausdrücklich für sie ausgewählte Dateien und Ordner.</p>
+<p>Für die Kontrolle von Zielordner und Sicherung liest sie unter anderem Datei- und Ordnerkennungen, Namen, Größe, Prüfsummen, Eigentümer und Freigabeinformationen. Sie lädt das verschlüsselte Archiv zur Integritätsprüfung wieder herunter.</p>
+<h2>Speicherung und Schutz</h2>
+<p>Die gesicherten Datenbanken können Dateinamen, Pfade, Aufnahmeinformationen, Prüfsummen, Kontobezüge und Bearbeitungsstände enthalten. Die Anwendung komprimiert und verschlüsselt die Datenbanken vor der Übertragung. In Google Drive liegen die verschlüsselten Archive in einem privaten Ordner. Der Dienst verarbeitet dabei auch Dateimetadaten.</p>
+<p>Die lokale Installation speichert die Zugangsdaten für die automatische Sicherung in zugriffsbeschränkten Dateien. Lokale Protokolle enthalten Angaben zum Ziel und zur Prüfung der Sicherung. Diese Website erhält keine Zugangsdaten oder Sicherungsdateien.</p>
+<h2>Verwendung und Weitergabe</h2>
+<p>Die Anwendung nutzt die Google-Daten ausschließlich für Sicherung, Prüfung und Wiederherstellung. Sie verkauft sie nicht und verwendet sie weder für Werbung noch zum Training von KI-Modellen. Für die Verwendung und Übertragung der über Google-APIs erhaltenen Informationen gelten die <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Vorgaben zur eingeschränkten Nutzung.</p>
+<h2>Widerruf und Löschung</h2>
+<p>Der Kontoinhaber kann die Freigabe jederzeit in den <a href="https://myaccount.google.com/connections">Google-Kontoeinstellungen</a> widerrufen. Damit enden künftige Zugriffe. Vorhandene Archive bleiben bis zur Löschung in Google Drive erhalten. Lokale Zugangsdaten, Datenbanken und Protokolle können separat auf dem eigenen Gerät entfernt werden.</p>
+<h2>Website und Kontakt</h2>
+<p>GitHub Pages stellt diese Informationsseiten bereit. Beim Aufruf verarbeitet GitHub technische Verbindungsdaten wie die IP-Adresse. Näheres steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die Seiten selbst verwenden keine Analysewerkzeuge.</p>
+<p>Fragen zur Anwendung beantwortet der Betreiber über die im Google-Zustimmungsbildschirm angegebene Supportadresse.</p>
+</main>
+<footer><span>Private Anwendung von FlorianPfaff</span><a href="datenschutz.html">Datenschutzerklärung</a></footer>
+</body>
+</html>

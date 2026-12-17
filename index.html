@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Datenbanksicherung · PhotoManagement</title>
+<style>
+:root{font:112.5%/1.62 system-ui,sans-serif;color:#142d37;background:#f6faf8;--accent:#086655;--line:#b7d6cf}
+body{max-width:39rem;padding:1.75rem clamp(1.2rem,4vw,2.4rem);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.86rem}
+header{border-bottom:1px solid var(--line);padding-bottom:1.2rem}
+footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;margin-top:3rem}
+a{color:var(--accent);text-underline-offset:.2em}
+header a:first-child{font-weight:730;text-decoration:none;letter-spacing:-.02em}
+h1{font-size:clamp(1.92rem,5vw,2.75rem);letter-spacing:-.04em;line-height:1.12;margin:2.5rem 0 1.2rem;text-wrap:balance;overflow-wrap:anywhere}
+h2{margin:1.75rem 0 .45rem;font-size:1.2rem;line-height:1.3}
+p{margin:.4rem 0 .9rem}
+.intro{font-size:1.12rem}
+code{font-size:.92em}
+@media(prefers-color-scheme:dark){:root{color:#e0edea;background:#10242a;--accent:#8ee7ce;--line:#34535a}}
+</style>
+</head>
+<body>
+<header><a href="./" lang="en">PhotoManagement</a><a href="datenschutz.html">Datenschutz</a></header>
+<main>
+<h1>Die Datenbank einer privaten Fotosammlung sichern</h1>
+<p class="intro">PhotoManagement hält fest, wo Fotos und Videos gespeichert sind und welche Kopien bereits geprüft wurden. Die tägliche Sicherung bewahrt diesen Stand für eine Wiederherstellung auf.</p>
+<h2>Wofür die Anwendung Google Drive verwendet</h2>
+<p>PhotoManagement erstellt auf dem eigenen Gerät eine Sicherung des Katalogs und des Verarbeitungsprotokolls. Es verschlüsselt das Archiv vor dem Upload, speichert es in einem privaten Google-Drive-Ordner und liest es zur Kontrolle vollständig zurück.</p>
+<p>Der Zugriff über die Drive-API ist auf Dateien beschränkt, die die Anwendung anlegt oder die ausdrücklich für sie ausgewählt werden. Die Sicherung enthält die Datenbanken. Die Foto- und Videodateien selbst gehören nicht dazu.</p>
+<h2>Wer die Anwendung nutzt</h2>
+<p>PhotoManagement dient dem privaten Eigengebrauch. Die Anmeldung erfolgt über die lokal eingerichtete Anwendung. Auf dieser Website gibt es keine Anmeldung und keinen Zugriff auf die Sicherungen.</p>
+<p><a href="datenschutz.html">Wie PhotoManagement Daten verarbeitet und wie sich die Freigabe widerrufen lässt</a></p>
+</main>
+<footer><span>Private Anwendung von FlorianPfaff</span><a href="datenschutz.html">Datenschutzerklärung</a></footer>
+</body>
+</html>
